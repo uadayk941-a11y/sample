@@ -1,1 +1,2 @@
-Today i9s Friday
+Today is Friday
+Hello friday!
